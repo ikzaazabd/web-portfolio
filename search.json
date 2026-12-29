@@ -3,14 +3,14 @@
     "t": "Arah: Machine Learning-Based Test",
     "s": "Project Manager, UI/UX Designer & Full-Stack Developer \u00b7 Capstone ML Web App",
     "g": "Projects",
-    "u": "https://github.com/ikzaazabd/Arah",
+    "u": "./projects.html#arah",
     "w": "arah machine learning potential test full stack web react node rest api project manager capstone"
   },
   {
     "t": "HydroTime - Water Drinking App",
     "s": "UX Researcher \u00b7 User Research, Personas, Wireframing (SDG 3 Health)",
     "g": "Projects",
-    "u": "#projects",
+    "u": "./projects.html#hydrotime",
     "w": "hydrotime water tracking hydration figma ux research user persona wireframe"
   },
   {
@@ -117,5 +117,33 @@
     "g": "Links",
     "u": "mailto:ikzaazabd@gmail.com",
     "w": "email contact gmail mail message"
+  },
+  {
+    "t": "Rawi",
+    "s": "Explore the project, prototype, and design process",
+    "g": "Projects",
+    "u": "./projects.html#rawi",
+    "w": "rawi project product design portfolio"
+  },
+  {
+    "t": "Buydee",
+    "s": "Explore the project, prototype, and design process",
+    "g": "Projects",
+    "u": "./projects.html#buydee",
+    "w": "buydee project product design portfolio"
+  },
+  {
+    "t": "Scentcy",
+    "s": "Explore the project, prototype, and design process",
+    "g": "Projects",
+    "u": "./projects.html#scentcy",
+    "w": "scentcy project product design portfolio"
+  },
+  {
+    "t": "Shelfwise",
+    "s": "Explore the project, prototype, and design process",
+    "g": "Projects",
+    "u": "./projects.html#shelfwise",
+    "w": "shelfwise project product design portfolio"
   }
 ]

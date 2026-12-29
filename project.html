@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Project | Ikzaaz Bakhtar Abdurrahman</title>
+  <meta name="description" content="Case study and product breakdown by Ikzaaz Bakhtar Abdurrahman.">
+  <script src="./js/theme-init.js"></script>
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body class="site-page project-detail-page">
+  <nav class="nav" aria-label="Main Navigation">
+    <a href="./index.html" class="nav-link">Home</a>
+    <a href="./about.html" class="nav-link">About</a>
+    <a href="./projects.html" class="nav-link is-active" aria-current="page">Projects</a>
+  </nav>
+
+  <main class="page project-detail-shell" id="project-detail-root">
+    <a href="./projects.html" class="project-back-link">
+      <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg>
+      <span>Projects</span>
+    </a>
+
+    <header class="pd-hero" id="pd-hero"></header>
+    <section class="pd-metrics" id="pd-metrics" aria-label="Project overview metrics"></section>
+    <section class="pd-section" id="pd-preview-section">
+      <h2 class="pd-section-title">Preview</h2>
+      <div class="pd-preview-grid" id="pd-preview"></div>
+    </section>
+
+    <div class="pd-two-col">
+      <div class="pd-main-col">
+        <section class="pd-section" id="pd-about-section">
+          <h2 class="pd-section-title">Case Study</h2>
+          <div class="pd-case-study" id="pd-case-study"></div>
+        </section>
+
+        <section class="pd-section" id="pd-history-section">
+          <h2 class="pd-section-title">Iterations &amp; Milestones</h2>
+          <div class="pd-history" id="pd-history"></div>
+        </section>
+      </div>
+
+      <aside class="pd-side-col">
+        <section class="pd-section" id="pd-notes-section">
+          <div class="pd-notes-header">
+            <h2 class="pd-section-title">Notes from the maker</h2>
+            <span class="pd-notes-count" id="pd-notes-count"></span>
+          </div>
+          <div class="pd-notes-list" id="pd-notes"></div>
+        </section>
+      </aside>
+    </div>
+
+    <section class="pd-section pd-related-section" id="pd-related-section">
+      <h2 class="pd-section-title">You might also like</h2>
+      <div class="pd-related-grid" id="pd-related"></div>
+    </section>
+  </main>
+
+  <footer class="footer">© 2026 · Ikzaaz Bakhtar Abdurrahman</footer>
+  <script type="module" src="./js/site-page.js"></script>
+  <script type="module" src="./js/project-detail.js"></script>
+</body>
+</html>
